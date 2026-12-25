@@ -1,4 +1,4 @@
-import { Pressable, ScrollView, Text } from "react-native";
+import { Alert, Pressable, ScrollView, Text } from "react-native";
 
 import { useMiniPlayerClearance } from "@/components/MiniPlayer";
 import { TrackRow } from "@/components/TrackRow";
@@ -16,7 +16,7 @@ export default function LibraryScreen() {
       contentContainerStyle={[readable, { paddingBottom: clearance }]}
     >
       <Pressable
-        onPress={() => addSongs().catch(() => alert("Could not add these songs."))}
+        onPress={() => addSongs().catch(() => Alert.alert("Could not add these songs."))}
         accessibilityRole="button"
         className="px-margin justify-center active:opacity-60"
         style={{ minHeight: 56 }}
