@@ -1,0 +1,33 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "ERRORR MUSIC: Song Player",
+        "subtitle": "Live lyrics, artists and favor",
+        "description": "Play your music and follow every word.\n\nERRORR MUSIC puts the song front and center. Open the player and watch live lyrics move with the track. When a song is instrumental, the screen lets you enjoy the artwork instead.\n\nBrowse artists and see their songs in one place. Tap the heart on the tracks you love and come back to them any time in your liked songs list.\n\nWhat you can do:\n\nPlay songs in a focused full-screen player.\nRead live lyrics as the music plays.\nExplore artist pages with their songs.\nSave favorites and find them again fast.\n\nThe interface is clean and smooth, with gentle haptics, blur and gradient effects that keep the focus on the music.\n\nOpen ERRORR MUSIC and press play.",
+        "keywords": [
+          "streaming",
+          "playlist",
+          "tunes",
+          "artist",
+          "audio",
+          "favorites",
+          "liked",
+          "singer",
+          "listen"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "Errorr Music",
+        "shortDescription": "Play songs with live lyrics, browse artists and save the tracks you like.",
+        "fullDescription": "ERRORR MUSIC is a music player built around the songs you love. Open a track and the full-screen player shows live lyrics that follow the music, so you can sing along without searching for the words.\n\nSome songs have no vocals. When a track is instrumental, the player tells you and lets you enjoy the artwork instead.\n\nExplore the catalogue by artist. Each artist page lists their songs, so it is easy to move from one track to the next and discover more from a singer you like.\n\nFound something you enjoy? Tap to like it. Your favorites are collected in a dedicated list, ready whenever you want to listen again. Your liked songs are stored on your device.\n\nHighlights:\n\n- Full-screen player with live lyrics\n- Clear message for instrumental tracks\n- Artist pages with song lists\n- A liked songs list for quick access\n- Smooth animations, soft gradients and subtle haptic feedback\n\nThe design is clean and modern, keeping attention on audio and lyrics rather than clutter. If you want a simple way to listen, follow lyrics and keep a personal list of favorite tracks, this player is made for that.\n\nInstall it, pick a song and press play."
+      }
+    }
+  }
+}
