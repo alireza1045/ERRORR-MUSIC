@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "ERRORR MUSIC",
+    "slug": "pc87baec0f862412c9e1a3c2788e7c231",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "pc87baec0f862412c9e1a3c2788e7c231",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "requireFullScreen": true,
+      "bundleIdentifier": "app.aicapabilityguide.qm4qgm",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "audio"
+        ]
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "./plugins/lovable-android-min-sdk",
+      "expo-router",
+      "expo-asset",
+      "expo-status-bar",
+      "expo-web-browser",
+      "expo-image",
+      "expo-font",
+      "expo-audio"
+    ],
+    "android": {
+      "package": "app.aicapabilityguide.qm4qgm",
+      "versionCode": 2
+    }
+  }
+}

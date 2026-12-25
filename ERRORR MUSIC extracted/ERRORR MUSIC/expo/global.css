@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* RGB channels so tailwind.config.ts can add alpha; lib/theme.ts mirrors them as hex. ERRORR MUSIC is used in the dark:
+   both appearances share one palette, warm black ground, paper-white ink, amber phosphor accent. */
+@layer base {
+  :root {
+    --background: 11 10 9;
+    --foreground: 243 239 230;
+    --card: 23 22 20;
+    --card-foreground: 243 239 230;
+    --primary: 255 176 0;
+    --primary-foreground: 26 18 0;
+    --secondary: 33 31 28;
+    --secondary-foreground: 243 239 230;
+    --muted: 33 31 28;
+    --muted-foreground: 168 162 151;
+    --destructive: 255 90 77;
+    --destructive-foreground: 26 5 0;
+    --border: 43 41 37;
+    --input: 33 31 28;
+  }
+
+  .dark:root {
+    --background: 11 10 9;
+    --foreground: 243 239 230;
+    --card: 23 22 20;
+    --card-foreground: 243 239 230;
+    --primary: 255 176 0;
+    --primary-foreground: 26 18 0;
+    --secondary: 33 31 28;
+    --secondary-foreground: 243 239 230;
+    --muted: 33 31 28;
+    --muted-foreground: 168 162 151;
+    --destructive: 255 90 77;
+    --destructive-foreground: 26 5 0;
+    --border: 43 41 37;
+    --input: 33 31 28;
+  }
+}
+
+/* react-native-web lets Text flex-shrink (native Yoga does not), so a one-line
+   tab label in the fixed-height tab item gets squeezed and clips its glyphs. */
+[role="tablist"] [role="tab"] > div[dir] {
+  flex-shrink: 0;
+}
