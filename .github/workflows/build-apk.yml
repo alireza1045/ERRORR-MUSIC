@@ -36,7 +36,7 @@ jobs:
 
       - name: Install dependencies
         working-directory: source/ERRORR MUSIC/expo
-        run: bun install --frozen-lockfile
+        run: bun install
 
       - name: Generate Android project
         working-directory: source/ERRORR MUSIC/expo
