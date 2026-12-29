@@ -28,6 +28,8 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
 
       - name: Extract Expo project
         run: unzip -q "ERRORR-MUSIC-fixed2.zip" -d source
